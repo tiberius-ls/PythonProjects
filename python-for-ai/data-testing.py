@@ -1,3 +1,5 @@
+Customer_name = input("Username: ")
+
 shirt_price = 25.00
 jeans_price = 45.00
 
@@ -13,6 +15,6 @@ discount = subtotal * 0.10
 
 final_total = subtotal - discount
 
-print(subtotal, "and", discount, "discount applied, your final total is:",
+print(Customer_name,"", "your order", subtotal, "and", discount, "discount applied, your final total is:",
        final_total, 
        "Please use the appropriate payment method!")
